@@ -16,3 +16,11 @@ int main()
 
     return 0;
 }
+
+// write a progrm to print factorial number
+#include <stdio.h>
+int main(){
+    int a=0,b=1;
+    printf("Enter the vlaue of n:");
+    scanf("")
+}
